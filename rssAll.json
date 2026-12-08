@@ -1,6 +1,6 @@
 [
   {
-    "published": 1796621394,
+    "published": 1796721180,
     "rssBase": {
       "独立开发变现": {
         "url": "https://www.ezindie.com/feed/rss.xml",
@@ -43,6 +43,12 @@
         "nameColor": "#df7150"
       }
     }
+  },
+  {
+    "name": "豌豆花下猫",
+    "title": "我分享过 2,034 个开源项目，这 10 个涨星最猛，值得收藏！",
+    "link": "https://pythoncat.top/posts/2026-12-08-top10-open-source-projects/",
+    "published": 1796688000
   },
   {
     "name": "阮一峰",
