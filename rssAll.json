@@ -1,6 +1,6 @@
 [
   {
-    "published": 1798604602,
+    "published": 1798691602,
     "rssBase": {
       "独立开发变现": {
         "url": "https://www.ezindie.com/feed/rss.xml",
@@ -43,6 +43,12 @@
         "nameColor": "#df7150"
       }
     }
+  },
+  {
+    "name": "独立开发变现",
+    "title": "独立开发变现周刊（第172期） : 一款关键词工具，收入接近3万美元",
+    "link": "https://www.ezindie.com/weekly/issue-172",
+    "published": 1798588800
   },
   {
     "name": "阮一峰",
